@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+html,
+body {
+  background-color: #F9F9FB;
+    /* Use our new light background color */
+}
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  
+}
